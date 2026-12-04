@@ -70,6 +70,7 @@ Sources of (mostly) technical (mostly long and worthwhile) reads.
 * [Tor Blog](https://blog.torproject.org/) - Tor
 
 ### infosec
+* [acidvegas x blog](https://acid.vegas/blog/) - analysis
 * [Akamai Blog](https://www.akamai.com/blog) - analysis
 * [Amnesty International Security Lab](https://securitylab.amnesty.org/) - analysis
 * [AWS security blog](https://aws.amazon.com/blogs/security/) - analysis
@@ -290,10 +291,12 @@ Sources of (mostly) technical (mostly long and worthwhile) reads.
 * [APNIC Blog](https://blog.apnic.net/) - analysis
 * [Anurag Bhatia's blog](https://anuragbhatia.com/) - analysis/routing
 * [Roderick Beck's blog](https://subseacables.blogspot.com/) - systems/analysis
+* [BGPKIT blog](https://bgpkit.com/blog/) - analysis
 * [Stephane Bortzmeyer's blog](https://www.bortzmeyer.org) - protocols
 * [Lukasz Bromirski''s blog](https://lukasz.bromirski.net/post/) - protocols/routing
 * [CableLabs blog](https://www.cablelabs.com/blog) - protocols/engineering
 * [CAIDA](https://www.caida.org/) - research/analysis
+* [CDN77 blog](https://www.cdn77.com/blog) - analysis
 * [CENIC blog](https://cenic.org/blog) - engineering/research
 * [Common Crawl blog](https://commoncrawl.org/blog) - research/analysis
 * [Jon Crowcroft's blog](https://paravirtualization.blogspot.com/)
