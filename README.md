@@ -35,7 +35,6 @@ Sources of (mostly) technical (mostly long and worthwhile) reads.
 * [The Washington Sun](https://www.washingtonsun.com/) - US
 * [ProPublica](https://www.propublica.org/) - investigations
 * [Reuters](https://www.reuters.com/) - global
-* [Semafor](https://www.semafor.com/) - global
 * [The Washington Post](https://www.washingtonpost.com) - US
 
 ### general science
