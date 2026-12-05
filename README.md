@@ -325,7 +325,6 @@ Sources of (mostly) technical (mostly long and worthwhile) reads.
 * [ISOC Live](https://isoclive.substack.com/) - news
 * [The ISP Column](http://ispcol.potaroo.net/) - analysis/research
 * [ISPreview](https://www.ispreview.co.uk/) - news
-* [Kentik Blog](https://www.kentik.com/blog/) - analysis/protocols
 * [Kevin McDonald's blog](https://kmcd.dev/) - protocols/software
 * [John Kristoff's blog](https://dataplane.org/jtk/blog/) - protocols/security
 * [LACNIC blog](https://blog.lacnic.net/en/) - news/analysis
