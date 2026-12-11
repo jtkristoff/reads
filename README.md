@@ -108,6 +108,7 @@ Sources of (mostly) technical (mostly long and worthwhile) reads.
 * [Greynoise blog](https://www.greynoise.io/blog) - analysis/malware
 * [Greynoise Labs](https://www.labs.greynoise.io/grimoire/) - analysis/malware
 * [The Hacker Factor](http://www.hackerfactor.com/blog/) - analysis
+* [Huntress blog](https://www.huntress.com/blog/) - analysis
 * [ImperialViolet](https://www.imperialviolet.org/) - crypto
 * [Infoblox blog](https://blogs.infoblox.com/) - analysis
 * [InfoGuard Labs](https://labs.infoguard.ch/) - analysis/malware
