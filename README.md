@@ -359,6 +359,7 @@ Sources of (mostly) technical (mostly long and worthwhile) reads.
 * [blogs.perl.org](http://blogs.perl.org/) - Perl
 * [Confessions of a Code Addict](https://blog.codingconfessions.com/) - Python/software development
 * [Bramus Van Damme's blog](https://www.bram.us/) - web development
+* [The Embedded Rustacean](https://www.theembeddedrustacean.com/archive) - Rust
 * [The Go BLog](https://blog.golang.org/) - Go
 * [Jupyter Blog](https://blog.jupyter.org/) - Juypter
 * [Mouse vs. Python](https://www.blog.pythonlibrary.org/) - Python
