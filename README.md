@@ -230,6 +230,7 @@ Sources of (mostly) technical (mostly long and worthwhile) reads.
 * [IT Notes](https://it-notes.dragas.net/) - systems/software
 * [Waldo Jaquith's blog](https://waldo.jaquith.org/) - software/opinion
 * [jwz's blog](https://www.jwz.org/blog/) - software/opinion
+* [S. Keshav's blog](https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/) - research/opinion
 * [Mallory Knodel's blog](https://internet.exchangepoint.tech/) - opinion/policy
 * [Konstantinos Komaitis](https://kkomaitis.substack.com/profile/posts) - opinion/policy
 * [Lawfare](https://www.lawfareblog.com/) - law/policy
