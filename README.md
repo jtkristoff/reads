@@ -228,6 +228,7 @@ Sources of (mostly) technical (mostly long and worthwhile) reads.
 * [Internet Society Blog](https://www.internetsociety.org/blog/) - news
 * [Internet Society Pulse](https://pulse.internetsociety.org/) - analysis/news
 * [Internet2 News & Blogs](https://internet2.edu/news/) - news
+* [Issues in Science and Technology](https://issues.org/) - opinion/policy
 * [IT Notes](https://it-notes.dragas.net/) - systems/software
 * [Waldo Jaquith's blog](https://waldo.jaquith.org/) - software/opinion
 * [jwz's blog](https://www.jwz.org/blog/) - software/opinion
